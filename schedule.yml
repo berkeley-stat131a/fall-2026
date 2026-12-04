@@ -590,7 +590,7 @@
         href: '/assignment7.html'
     - type: HW
       id: '8'
-      name: Released (tentative)
+      name: Released
       auxil:
       - id: Homework 8
         href: '/assignment8.html'
@@ -657,8 +657,8 @@
     - type: Lecture
       id: 'MT3P'
       name: MT3 Prep Lecture
-      # auxil:
-      # - id: Practice problems on bcourses (TBD)
+      auxil:
+      - id: No worksheet or slides today
         # href: '#'
   - date: Tue Dec 1
     items: []
@@ -677,8 +677,8 @@
     - type: Lecture
       name: Overview of statistical methods II + AMA
       auxil:
-      - id: Slides (TBD)
-        # href: https://docs.google.com/presentation/d/1_7oJHf85G8XBKj5XLlAZ4_vEX_d4LeHfJsrGEdXz9Lo/edit?usp=sharing
+      - id: Abridged slides
+        href: https://docs.google.com/presentation/d/1-ty4FVi-Vhctv7XO_d1oIwXptP_ib3I362CBVb_Gm_8/edit?usp=sharing
       - id: No worksheet today
         # href: https://docs.google.com/presentation/d/16eeUOIbWVCe22mzl0eqOQfRob5mHUqeGllrqPdOXeNs/edit?usp=sharing
       id: '34'
