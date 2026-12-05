@@ -677,8 +677,8 @@
     - type: Lecture
       name: Overview of statistical methods II + AMA
       auxil:
-      - id: Abridged slides
-        href: https://docs.google.com/presentation/d/1-ty4FVi-Vhctv7XO_d1oIwXptP_ib3I362CBVb_Gm_8/edit?usp=sharing
+      - id: Slides
+        href: https://docs.google.com/presentation/d/1fN7mnI4fWLec5BTyNz0p1AVkDRSusqDRTijMia18Ys4/edit?usp=sharing
       - id: No worksheet today
         # href: https://docs.google.com/presentation/d/16eeUOIbWVCe22mzl0eqOQfRob5mHUqeGllrqPdOXeNs/edit?usp=sharing
       id: '34'
