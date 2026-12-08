@@ -694,3 +694,11 @@
     - type: Exam
       id: ''
       name: Midterm 3 retake in CBTF offered today
+- week: 17
+  days:
+  - date: Thu Dec 17
+    items:
+    - type: Exam
+      id: ''
+      name: Final exam in VLSB 2040 @ 3-6pm
+

@@ -21,15 +21,17 @@ listing:
 
 <!-- ::: -->
 
-[Concept check form](https://docs.google.com/forms/d/e/1FAIpQLScnthLeOwlfNrkCJ69LWgWnmaA-qTNcbtxrHgMmWD4LCZVNug/viewform?usp=sf_link) (if you arrive to lecture a couple minutes late)\
+<!-- [Concept check form](https://docs.google.com/forms/d/e/1FAIpQLScnthLeOwlfNrkCJ69LWgWnmaA-qTNcbtxrHgMmWD4LCZVNug/viewform?usp=sf_link) (if you arrive to lecture a couple minutes late)\ -->
 
 ## Announcements 📣
 
-If you have DSP Accommodations, [register them ASAP](https://dsp.berkeley.edu/students/policies/accommodations-requesting-letters-accommodation).
+Final exam 3-6pm on Thursday, December 17 in VLSB 2040.
 
-<!-- [HW4](/assignment4.qmd) is released. Due Friday 9/25. -->
+If you have DSP accommodations, your exam may be at a different time and place. 
 
-Sign up for optional tutoring [here](https://docs.google.com/forms/d/e/1FAIpQLSdeCWJQYmyjLKMKt-LVyesuR2Mt1MdFE_AJW1TJntB_NIsKHw/viewform?usp=publish-editor)!
+<!-- If you have DSP Accommodations, [register them ASAP](https://dsp.berkeley.edu/students/policies/accommodations-requesting-letters-accommodation). -->
+
+<!-- Sign up for optional tutoring [here](https://docs.google.com/forms/d/e/1FAIpQLSdeCWJQYmyjLKMKt-LVyesuR2Mt1MdFE_AJW1TJntB_NIsKHw/viewform?usp=publish-editor)! -->
 
 <!-- Read the [syllabus](https://stat131a.berkeley.edu/fall-2026/syllabus.html). -->
 
